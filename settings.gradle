@@ -1,0 +1,2 @@
+include ':app1'
+rootProject.name = "Sample_Android_Application"
